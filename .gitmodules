@@ -17,13 +17,13 @@
 [submodule "robotstxtr"]
 	path = robotstxtr
 	url = https://gitlab.com/bart-turczynski/robotstxtr
+[submodule "rseo"]
+	path = rseo
+	url = https://gitlab.com/bart-turczynski/seor
+	branch = main
 [submodule "rurl"]
 	path = rurl
 	url = https://gitlab.com/bart-turczynski/rurl
-[submodule "seor"]
-	path = seor
-	url = https://gitlab.com/bart-turczynski/seor
-	branch = main
 [submodule "sitemapr"]
 	path = sitemapr
 	url = https://gitlab.com/bart-turczynski/sitemapr
